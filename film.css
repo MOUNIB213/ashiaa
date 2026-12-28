@@ -1,0 +1,20 @@
+/* شكل الصفحة تحت الأشعة. يُطبَّق على النسخة وحدها، فوق style.css نفسه. */
+:host { background: #04121c; color: #d6f0ff; }
+.page { position: absolute; top: 0; will-change: transform; }
+* { transition: none !important; animation: none !important; }
+main { color: #bfe4f8; }
+main :is(.name, h2, h3, .big) { color: transparent; -webkit-text-stroke: 1.2px #dff4ff; }
+main :is(h3, .big) { -webkit-text-stroke-width: .8px; }
+main .btn { background: #bfe4f81c; color: #dff4ff; box-shadow: inset 0 0 0 1px #8fd0f2; }
+main :is(p, a, bdi) { color: #bfe4f8; }
+main .row { border-color: #2b6c90; }
+main .shot { background: none; }
+main .shot img { filter: grayscale(1) invert(1) contrast(1.45) brightness(.44) sepia(1) hue-rotate(168deg) saturate(1.9); mix-blend-mode: screen; }
+.marks, .marks * { position: absolute; font-style: normal; }
+.marks { inset: 0; direction: ltr; text-align: left; font: 400 12px/1.65 Mono, Alexandria, monospace; }
+.code { margin: 0; overflow: hidden; padding: 30px 14px; columns: 380px; column-gap: 34px; column-fill: auto; white-space: pre-wrap; overflow-wrap: anywhere; color: #4b97c1; font: inherit; }
+.box { outline: 1px solid #63b3dc70; }
+.box.outer { outline: 1px dashed #63b3dc80; }
+.box b { bottom: 100%; left: 0; padding: 0 5px; background: #04121cd9; color: #8fd3f7; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.box.outer b { bottom: auto; top: 0; }
+.box i { right: 0; bottom: 0; padding: 0 5px; background: #04121cd9; color: #6fb6dc; }
